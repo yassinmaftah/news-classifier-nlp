@@ -1,0 +1,35 @@
+# Data manipulation
+numpy==1.26.4
+pandas==2.2.3
+
+# Dataset
+datasets==3.6.0
+
+# Visualization
+matplotlib==3.10.1
+seaborn==0.13.2
+wordcloud==1.9.4
+
+# Machine Learning
+scikit-learn==1.6.1
+scipy==1.13.1
+
+# Deep Learning
+tensorflow==2.19.0
+
+# NLP
+gensim==4.4.0
+
+# Development
+jupyterlab==4.4.0
+ipykernel==6.29.5
+
+# Deployment
+streamlit==1.44.1
+
+# Utilities
+pyyaml==6.0.2
+joblib==1.4.2
+
+# Testing
+pytest==8.3.5

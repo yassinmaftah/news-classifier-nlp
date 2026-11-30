@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+.ipynb_checkpoints
+.pytest_cache
+
+data/
+models/
+artifacts/
+reports/
+
+.env
+*.log

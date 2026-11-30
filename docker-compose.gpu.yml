@@ -1,0 +1,18 @@
+services:
+  jupyter:
+    image: news-classifier-nlp:gpu
+    build:
+      args:
+        ENABLE_GPU: "true"
+
+    environment:
+      TF_FORCE_GPU_ALLOW_GROWTH: "true"
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities:
+                - gpu
