@@ -1,0 +1,40 @@
+{
+    "model": "Keras_SimpleRNN",
+    "embedding_type": "Keras",
+    "embedding_dim": 128,
+    "rnn_units": 64,
+    "trainable_embedding": true,
+    "epochs_completed": 4,
+    "best_epoch": 1,
+    "test_loss": 0.31053367257118225,
+    "accuracy": 0.9010526315789473,
+    "precision": 0.9009430900532519,
+    "recall": 0.9010526315789473,
+    "f1_score": 0.9005567313559557,
+    "confusion_matrix": [
+        [
+            1658,
+            99,
+            67,
+            76
+        ],
+        [
+            13,
+            1874,
+            5,
+            8
+        ],
+        [
+            92,
+            31,
+            1653,
+            124
+        ],
+        [
+            33,
+            23,
+            181,
+            1663
+        ]
+    ]
+}
