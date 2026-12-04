@@ -1,0 +1,43 @@
+{
+    "model": "SkipGram_LSTM_Trainable",
+    "test_loss": 0.2350977212190628,
+    "accuracy": 0.9232894736842105,
+    "precision": 0.9231267756800559,
+    "recall": 0.9232894736842105,
+    "f1_score": 0.9231212385910891,
+    "confusion_matrix": [
+        [
+            1730,
+            52,
+            73,
+            45
+        ],
+        [
+            18,
+            1869,
+            8,
+            5
+        ],
+        [
+            61,
+            15,
+            1686,
+            138
+        ],
+        [
+            42,
+            11,
+            115,
+            1732
+        ]
+    ],
+    "embedding_type": "Skip-Gram",
+    "embedding_dim": 128,
+    "window": 5,
+    "min_count": 2,
+    "word2vec_epochs": 10,
+    "lstm_units": 64,
+    "trainable_embedding": true,
+    "epochs_completed": 5,
+    "best_epoch": 2
+}
